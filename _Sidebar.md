@@ -5,7 +5,7 @@
 
 ## [Cassandra Road Map](./Cassandra-Road-Map)
 * [Platform Roadmap](https://github.com/the-muses/Cassandra/wiki/Cassandra-Road-Map#platform-road-map)
-* [MVP List}(https://github.com/the-muses/Cassandra/wiki/Cassandra-Road-Map#mvp-list)
+* [MVP List](https://github.com/the-muses/Cassandra/wiki/Cassandra-Road-Map#mvp-list)
 * [Educational Roadmap](https://github.com/the-muses/Cassandra/wiki/Cassandra-Road-Map#educational-road-map)
 
 ## [Contribution Guidlines](./Contribution-Guidlines)
