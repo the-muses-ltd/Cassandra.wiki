@@ -12,7 +12,6 @@
 * [Contributing to Cassandra](https://github.com/the-muses/Cassandra/wiki/Contribution-Guidlines#contributing-to-the-muses-projects)
 * [Github Etiquette](https://github.com/the-muses/Cassandra/wiki/Contribution-Guidlines#github-etiquette)
 
-## [LICENSE](./LICENSE)
 ## [Licensing Information](./Licensing-Information)
 
 
