@@ -1,3 +1,63 @@
 # Platform Road Map
+## Stage 1: Minimum Viable Product (MVP)
+Creation of the MVP to distribute and aggregate educational recourses. Intended Minimum Viable Product
+
+## Stage 2: Launch
+Populating platform with educational recources and making it freely available to any users.
+
+## Stage 3: Gain User Feedback
+Analyse user feedback to update the way forward for the platform.
+
+## Stage 4: Begin on going iterative design
+Using user feedback and research, continuously update and improve the platform to make education easier and more accesible for learners.
+
+<br/>
+
+
+# MVP List:
+
+## Authentication
+Simple Authentication for tracking of user data and to improve UI through tailored experience.
+* Users can sign up, sign in, log out.
+* Users can't use certain features without logging in (creating posts, voting/rating and commenting), however educational resources are available without registration.
+
+## Navigation (navbar or alternative)
+Conventional Navigation for traversing website.
+
+## Viewing of Videos 
+Ability to watch lecture video (linked to youtube and Vimeo, external link and our own from our channel).
+* Viewing Portal
+* Connected to Links and categories in backend.
+
+## Review online resources 
+Uses the users to self sort through the plethora of educational resources and help learners to find quality resources.
+* Users can rate and comment on educational resources.
+* Users can vote on external platforms and resources, which will then be sorted by number of votes.
+
+## Categorisation for filtering and searching 
+* Enable adding multiple categories when creating a post.
+* Enable filtering and cross page searching for posts by category or title.
+
+## Searchability 
+Search through resources by category, title or description.
+* Search-bars at top of page.
+* Filtering options.
+
+## Contact us and Support 
+Currently being implemented through an AI chatbot from collect.chat.
+
+## About page
+Simple informational page.
+
+<br/>
+
 
 # Educational Road Map
+## Stage 1. Vocational
+Due to hurdles of accreditation the largest and fastest impact from open access education will be through focusing on Vocational and skill based educations, where students can create a portfolio to 
+
+## Stage 2. Making Educational Resources Available
+Then move to more theoretical and strong focus on accrediting educations
+
+## Stage 3. Accreditation
+
