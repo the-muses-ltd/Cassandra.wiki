@@ -1,6 +1,6 @@
 # Platform Road Map
 ## Stage 1: Minimum Viable Product (MVP)
-Creation of the MVP to distribute and aggregate educational recourses. Intended Minimum Viable Product
+Creation of the MVP to distribute and aggregate educational recourses. 
 
 ## Stage 2: Launch
 Populating platform with educational recources and making it freely available to any users.
