@@ -1,7 +1,7 @@
 # Cassandra
 
 ## About Cassandra
-The Cassandra project is being created by The Muses non-profit organisation with the intention of distributing educational resources openly without financial costs to student. This is with the aim of equal opportunity to education.
+The Cassandra project is being created by The Muses non-profit organisation with the intention of distributing educational resources openly without financial costs to students. This is with the aim of equal opportunity to education.
 
 
 ## About The Muses
