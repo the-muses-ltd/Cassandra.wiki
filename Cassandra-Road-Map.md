@@ -3,7 +3,7 @@
 Creation of the MVP to distribute and aggregate educational recourses. 
 
 ## Stage 2: Launch
-Populating platform with educational recources and making it freely available to any users.
+Populating platform with educational resources and making it freely available to any users.
 
 ## Stage 3: Gain User Feedback
 Analyse user feedback to update the way forward for the platform.
@@ -28,6 +28,10 @@ Conventional Navigation for traversing website.
 Ability to watch lecture video (linked to youtube and Vimeo, external link and our own from our channel).
 * Viewing Portal
 * Connected to Links and categories in backend.
+
+## External online resources 
+A page of external resources and platforms where users can search for what resources are already freely available online. These recourses will be vetted to confirm that they are actually
+* Logged in Users can create posts of external online resources with links to these resources.
 
 ## Review online resources 
 Uses the users to self sort through the plethora of educational resources and help learners to find quality resources.
